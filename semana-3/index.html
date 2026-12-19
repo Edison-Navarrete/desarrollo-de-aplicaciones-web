@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>Sistema Web de Gestión y Control de Inventarios</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #243247;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #12345a;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        header p {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #087e9b;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px 15px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1050px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+
+        section,
+        aside {
+            background-color: white;
+            margin-bottom: 22px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+
+        h2 {
+            color: #087e9b;
+            margin-top: 0;
+        }
+
+        .imagen-bodega {
+            display: block;
+            max-width: 100%;
+            width: 750px;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Reproductor de YouTube adaptable */
+
+        .contenedor-video {
+            width: 100%;
+            max-width: 900px;
+            margin: 20px auto;
+            aspect-ratio: 16 / 9;
+            background-color: #000;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .contenedor-video iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        a {
+            color: #087e9b;
+        }
+
+        footer {
+            background-color: #12345a;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 25px 15px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            section,
+            aside {
+                padding: 18px;
+            }
+
+            nav a {
+                margin: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+        <h1>Sistema Web de Gestión y Control de Inventarios</h1>
+        <p>Organización inteligente, inventarios eficientes</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios o Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- SECCIÓN INICIO -->
+
+        <section id="inicio">
+
+            <h2>Inicio</h2>
+
+            <p>
+                Bienvenidos a nuestro Sistema Web de Gestión y Control
+                de Inventarios, una propuesta tecnológica diseñada para
+                facilitar la organización de productos, el seguimiento
+                de existencias y la administración de información
+                relacionada con bodegas y proveedores.
+            </p>
+
+        </section>
+
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+
+        <section id="quienes-somos">
+
+            <h2>Quiénes Somos</h2>
+
+            <article>
+
+                <p>
+                    Somos un proyecto académico orientado al desarrollo
+                    de una solución web para mejorar la gestión y el
+                    control de inventarios en pequeños y medianos
+                    negocios. Nuestra propuesta surge de la necesidad
+                    de organizar adecuadamente la información de los
+                    productos almacenados, reducir los errores en los
+                    registros y facilitar la consulta de existencias
+                    disponibles.
+                </p>
+
+                <p>
+                    El Sistema Web de Gestión y Control de Inventarios
+                    busca representar una herramienta accesible y
+                    organizada que permita registrar productos,
+                    consultar cantidades, identificar proveedores
+                    y mantener un seguimiento de los movimientos
+                    de mercadería.
+                </p>
+
+                <p>
+                    Mediante una interfaz sencilla, se pretende facilitar
+                    las actividades administrativas relacionadas con
+                    el almacenamiento y la distribución de productos.
+                    Actualmente, el proyecto se encuentra en su etapa
+                    inicial de desarrollo, por lo que esta página
+                    presenta su estructura institucional y las
+                    funcionalidades que se espera implementar.
+                </p>
+
+                <p>
+                    Nuestro objetivo es continuar incorporando mejoras
+                    tecnológicas que contribuyan a una administración
+                    más eficiente, ordenada y confiable de los inventarios,
+                    aprovechando las herramientas del desarrollo web.
+                </p>
+
+            </article>
+
+            <img
+                class="imagen-bodega"
+                src="img/bodega.jpeg"
+                alt="Bodega con productos y equipos informáticos para la gestión de inventarios"
+            >
+
+        </section>
+
+        <!-- SECCIÓN SERVICIOS -->
+
+        <section id="servicios">
+
+            <h2>Servicios o Productos</h2>
+
+            <p>
+                Nuestro sistema contempla las siguientes funcionalidades:
+            </p>
+
+            <ul>
+                <li>Registro y organización de productos.</li>
+                <li>Control de existencias disponibles en bodega.</li>
+                <li>Administración de información de proveedores.</li>
+                <li>Seguimiento de entradas y salidas de mercadería.</li>
+                <li>Consulta de información de inventarios.</li>
+                <li>Generación de reportes administrativos.</li>
+            </ul>
+
+        </section>
+
+        <!-- SECCIÓN VIDEO -->
+
+        <div class="contenedor-video">
+
+    <iframe
+        src="https://www.youtube.com/embed/fr_mKMh3mQQ"
+        srcdoc="<style>
+            html, body { margin: 0; height: 100%; background: #000; }
+            a { display: block; position: relative; height: 100%; }
+            img { width: 100%; height: 100%; object-fit: cover; display: block; }
+            span { position: absolute; top: 50%; left: 50%; width: 72px; height: 50px; margin: -25px 0 0 -36px; background: #f00; border-radius: 14px; }
+            span::after { content: ''; position: absolute; top: 14px; left: 29px; border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #fff; }
+        </style>
+        <a href='https://www.youtube.com/watch?v=fr_mKMh3mQQ' target='_blank' rel='noopener' aria-label='Ver el video en YouTube'>
+            <img src='https://img.youtube.com/vi/fr_mKMh3mQQ/hqdefault.jpg' alt='Miniatura del video'>
+            <span></span>
+        </a>"
+        title="Video sobre gestión de inventarios"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+<p>
+    <a href="https://www.youtube.com/watch?v=fr_mKMh3mQQ" target="_blank" rel="noopener noreferrer">
+        Ver el video directamente en YouTube
+    </a>
+</p>
+            <p>
+                <strong>Teléfono:</strong>
+                <a href="tel:+593989871607">
+                    0989871607
+                </a>
+            </p>
+
+            <p>
+                <strong>Dirección:</strong>
+                Daule, Juan Bautista Aguirre, Ecuador.
+            </p>
+
+            <p><strong>Redes sociales:</strong></p>
+
+            <ul>
+
+                <li>
+                    <a
+                        href="https://www.youtube.com/@EdisonNavarrete-j5o"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        YouTube
+                    </a>
+                </li>
+
+                
+                <li>
+                    <a
+                        href="mailto:ee.navarretea@uea.edu.ec"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        correo electrónico
+                    </a>
+                </li>
+
+                
+                <li>
+                    <a
+                        href="https://wa.me/593989871607"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        WhatsApp
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+
+        <aside>
+
+            <h2>Información complementaria</h2>
+
+            <p>
+                Este proyecto se encuentra en desarrollo académico.
+                Entre sus beneficios previstos destacan la organización
+                de registros, la consulta rápida de productos y el apoyo
+                al control de existencias.
+            </p>
+
+            <p>
+                Las funcionalidades descritas representan objetivos
+                de implementación y no servicios comerciales activos.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>
+            Desarrollado por Edison Euclides Navarrete Arreaga
+        </p>
+
+        <p>
+            Asignatura: Desarrollo de Aplicaciones Web
+        </p>
+
+        <p>
+            © 2026 - Proyecto Integrador Unidad 1
+        </p>
+
+    </footer>
+
+</body>
+</html>*
